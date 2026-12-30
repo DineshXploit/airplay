@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <!-- Layer 1: Outer resonance disc (HIG safe zone centered) -->
+    <path
+        android:fillColor="#B85EDFFF"
+        android:pathData="M512,262a250,250 0 1,0 0,500a250,250 0 1,0 0,-500z" />
+    <!-- Layer 2: Overlapping acoustic disc -->
+    <path
+        android:fillColor="#E00A5C8A"
+        android:pathData="M512,324a188,188 0 1,0 0,376a188,188 0 1,0 0,-376z" />
+    <!-- Layer 3: Optically centered rounded play prism -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M482,374 L662,478 C688,493 688,531 662,546 L482,650 C456,665 424,646 424,616 L424,408 C424,378 456,359 482,374 Z" />
+</vector>
